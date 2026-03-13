@@ -1,0 +1,61 @@
+family:
+  members:
+    - name: "Parent 1"
+      role: parent
+      preferences: "No specific restrictions"
+      restrictions: null
+    - name: "Parent 2"
+      role: parent
+      preferences: "Loves spicy food, red meat. High spice tolerance."
+      restrictions: null
+    - name: "Child 1"
+      role: child
+      preferences: "Picky eater, loves rice"
+      restrictions: null
+    - name: "Child 2"
+      role: child
+      preferences: "Loves veggies, seafood, mushrooms"
+      restrictions: "Egg allergy (baked-in OK, standalone NO)"
+
+meal_preferences:
+  cuisine_priority: ["Korean", "American", "Asian-fusion"]
+  max_prep_time_min: 30
+  weekly_korean_meals_min: 4
+  batch_cooking_days: ["Sunday", "Wednesday"]
+  quick_meal_days: ["Monday", "Thursday"]
+  grocery_budget_weekly: 140
+
+meal_rules:
+  breakfast: "Simple — toast, cereal, fruit. Check egg allergy for Child 2."
+  lunch: "Leftovers or simple"
+  dinner: "Main meal, under 30 min unless batch cooking day"
+  child2_always_rice: true
+  parent2_spicy_ok: true
+  kids_mild: true
+  prioritize_expiring: true
+  use_existing_first: true
+
+preferred_stores:
+  - Costco
+  - Walmart
+  - Local grocery
+
+pantry_staples:
+  - rice
+  - soy sauce
+  - sesame oil
+  - gochugaru (red pepper flakes)
+  - doenjang (soybean paste)
+  - gochujang (red pepper paste)
+  - garlic
+  - sesame seeds
+  - mirin
+  - dashida (stock powder)
+  - dried seaweed
+  - salt
+  - black pepper
+  - cooking oil
+  - olive oil
+  - sugar
+  - flour
+  - butter

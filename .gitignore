@@ -1,0 +1,10 @@
+data/salim.db
+data/custom_merchants.json
+data/reports/
+__pycache__/
+*.pyc
+.env
+*.gradio/
+flagged/
+.DS_Store
+.claude/

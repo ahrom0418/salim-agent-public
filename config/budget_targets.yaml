@@ -1,0 +1,184 @@
+# ============================================
+# Budget Targets — SAMPLE DATA
+# ============================================
+# Replace all amounts with YOUR actual numbers.
+# All amounts in USD.
+# ============================================
+
+# ============================================
+# Monthly Income
+# ============================================
+income:
+  primary_salary: 7000   # Replace with your income
+  secondary_salary: 3000 # Replace with partner's income (0 if N/A)
+  total: 10000
+
+# ============================================
+# Fixed Expenses: Loans & Mortgage
+# ============================================
+fixed_loans:
+  - name: "Mortgage"
+    amount: 2000
+    match_keywords: ["mortgage"]
+    autopay: true
+  - name: "Car Loan"
+    amount: 400
+    match_keywords: ["auto loan", "car payment"]
+    autopay: true
+
+# ============================================
+# Fixed Expenses: Utilities
+# ============================================
+utilities:
+  - name: "Electricity"
+    amount: 150
+    match_keywords: ["power", "electric"]
+    autopay: true
+  - name: "Water"
+    amount: 60
+    match_keywords: ["water"]
+  - name: "Internet"
+    amount: 80
+    match_keywords: ["internet", "spectrum", "comcast", "att"]
+    autopay: true
+
+# ============================================
+# Fixed Expenses: Insurance
+# ============================================
+insurance:
+  - name: "Auto Insurance"
+    amount: 300
+    match_keywords: ["insurance", "allstate", "geico", "progressive"]
+    autopay: true
+
+# ============================================
+# Fixed Expenses: Childcare (remove if N/A)
+# ============================================
+childcare:
+  - name: "Daycare / School"
+    amount: 1500
+    match_keywords: ["daycare", "school", "montessori"]
+    autopay: true
+
+# ============================================
+# Fixed Expenses: Subscriptions
+# ============================================
+subscriptions:
+  - name: "Streaming (Netflix, Spotify, etc)"
+    amount: 40
+    match_keywords: ["netflix", "spotify", "youtube"]
+    autopay: true
+  - name: "AI Tools (Claude, ChatGPT)"
+    amount: 20
+    match_keywords: ["claude.ai", "anthropic", "openai", "chatgpt"]
+    autopay: true
+
+# ============================================
+# Variable Monthly Budgets (tracked by 돈 지킴이!)
+# ============================================
+monthly_budgets:
+  groceries:
+    target: 600
+    notes: "Costco, Walmart, local grocery"
+    alert_threshold_pct: 80
+
+  work_meals:
+    target: 100
+    notes: "Workplace cafeteria or lunch out"
+    alert_threshold_pct: 80
+
+  dining_out:
+    target: 150
+    notes: "Restaurants + delivery. Keep delivery to 2x/month max."
+    alert_threshold_pct: 60
+
+  shopping_amazon:
+    target: 100
+    notes: "Amazon purchases. $30+ = 48-hour wait rule."
+    alert_threshold_pct: 50
+
+  gas:
+    target: 100
+    notes: "Gas stations"
+    alert_threshold_pct: 90
+
+  misc:
+    target: 100
+    notes: "Retail, health, personal care, miscellaneous"
+    alert_threshold_pct: 80
+
+# ============================================
+# Weekly Targets (auto-calculated: monthly / 4.33)
+# ============================================
+weekly_overrides:
+  groceries: 139
+  work_meals: 23
+  dining_out: 35
+  shopping_amazon: 23
+  gas: 23
+
+# ============================================
+# Impulse Spending Rules
+# ============================================
+impulse_detection:
+  single_purchase_flag: 30
+  weekly_non_essential_count_flag: 3
+  watch_list:
+    - Amazon
+    - DoorDash
+    - Target
+    - Temu
+    - Instacart
+  cooldown_reminder: true
+  cooldown_message_ko: "정말 필요한 건가요? 48시간만 기다려보세요."
+  cooldown_message_en: "Do you really need this? Wait 48 hours."
+
+# ============================================
+# Debt Tracker (Sample Cards)
+# ============================================
+debts:
+  credit_cards:
+    - name: "Sample Card A"
+      balance: 3000
+      interest_rate: 24.99
+      minimum_payment: 75
+      status: "ACTIVE — current payoff target"
+
+    - name: "Sample Card B"
+      balance: 5000
+      interest_rate: 19.99
+      minimum_payment: 100
+      status: "ACTIVE — next target after Card A"
+
+  loans:
+    - name: "Sample Personal Loan"
+      balance: 10000
+      interest_rate: 10.0
+      minimum_payment: 300
+      payoff_date: "2028-12"
+
+  milestones:
+    - date: "2026-06"
+      event: "Card A paid off!"
+      celebration_ko: "카드 A 완납! 🎉"
+
+    - date: "2026-12"
+      event: "Card B paid off!"
+      celebration_ko: "카드 B 완납! 🎊"
+
+    - date: "2028-12"
+      event: "Personal loan paid off — debt free!"
+      celebration_ko: "대출 완납 — 빚 제로! 🎊🎊🎊"
+
+# ============================================
+# Report Preferences
+# ============================================
+reports:
+  weekly_report_day: Sunday
+  tone: firm_but_kind
+  korean_encouragement: true
+  show_comparisons: true
+  honesty_rules:
+    - "Never minimize overspending — state real numbers"
+    - "Celebrate ONLY when actually under budget"
+    - "Flag delivery app and Amazon purchases immediately"

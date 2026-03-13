@@ -1,0 +1,5 @@
+sqlalchemy
+anthropic
+gradio
+pyyaml
+openpyxl
